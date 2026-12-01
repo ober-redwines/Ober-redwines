@@ -6,7 +6,7 @@ HEY YOU Yes you im trying to hit a goal by getting a friend hugely similar inter
 are you really energetic and love humor and is talkive are you full joy and whimzy do you get mad sometimes? promise you dont use nsfw jokes? are you never insensitive? do you lovee matching and making ocs togetheter? DO YOU LOVE DRAWING WITH PEOPLE? promise you do not steal inspos without credits? do you love talking about your ocs or tell facts about them? are you into among us?👁 its okay if really not, do you always pinky promise? are you hyper? do you play roblox? its okay if nah, are you goofy and stupid around friends? as in silly ofc pfhh
 do you make akward jokes?
 okay those are my quetions for now
-if you are a yes to all of them..PLEASE FOR JOY BE MY GREAT FREIND please PLEASE???
+if you are a yes to all of them..PLEASE FOR JOY WHISPER ME ON PT TO BE COOL FREIDNS PLEASE???
 yeah im going to obviously grab your neck
 
 ## 'this is unfair! why ME?'
